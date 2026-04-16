@@ -31,7 +31,7 @@ public class VotoService {
     private RestauranteRepository restauranteRepository;
 
     public Voto criarVoto(VotoRequestDTO request) {
-        Optional<Voto> v = votosRepository.findByIdFuncionario(request.idFuncionario());
+        Optional<Voto> v = votosRepository.findByFuncionarioIdFuncionario(request.idFuncionario());
         
 
         if(v.isPresent() &&

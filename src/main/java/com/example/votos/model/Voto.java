@@ -26,7 +26,7 @@ public class Voto {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     @Column(name = "id_voto")
-    private String id;
+    private String idVoto;
 
     @Column(name = "data_voto")
     private LocalDate data;

@@ -24,7 +24,7 @@ public class Restaurante {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     @Column(name = "id_restaurante")
-    private String id;
+    private String idRestaurante;
 
     private String nome;
 

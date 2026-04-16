@@ -6,8 +6,8 @@ import com.example.votos.model.Funcionario;
 import com.example.votos.model.Restaurante;
 import com.example.votos.model.Voto;
 
-public record VotoResponseDTO(String id, LocalDate data, Funcionario funcionario, Restaurante restaurante) {
+public record VotoResponseDTO(String idVoto, LocalDate data, Funcionario funcionario, Restaurante restaurante) {
     public VotoResponseDTO(Voto v) {
-        this(v.getId(), v.getData(), v.getFuncionario(), v.getRestaurante());
+        this(v.getIdVoto(), v.getData(), v.getFuncionario(), v.getRestaurante());
     }
 }

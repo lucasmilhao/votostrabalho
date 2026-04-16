@@ -7,5 +7,5 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import com.example.votos.model.Voto;
 
 public interface VotosRepository extends JpaRepository<Voto, String> {
-    Optional<Voto> findByIdFuncionario(String idFuncionario);
+    Optional<Voto> findByFuncionarioIdFuncionario(String idFuncionario);
 }

@@ -24,7 +24,7 @@ public class Funcionario {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     @Column(name = "id_funcionario")
-    private String id;
+    private String idFuncionario;
 
     private String nome;
 

@@ -17,6 +17,7 @@ import com.example.votos.exceptions.FuncionarioExistenteException;
 import com.example.votos.exceptions.FuncionarioNaoEncontradoException;
 import com.example.votos.exceptions.RestauranteExistenteException;
 import com.example.votos.exceptions.RestauranteNaoEncontradoException;
+import com.example.votos.exceptions.VotoExistenteException;
 
 
 @RestControllerAdvice
@@ -39,6 +40,11 @@ public class RestExceptionHandler extends ResponseEntityExceptionHandler {
 
     @ExceptionHandler(RestauranteNaoEncontradoException.class)
     private ResponseEntity<ErroResponseDTO> restauranteNaoEncontrado(RestauranteNaoEncontradoException e) {
+        return ResponseEntity.badRequest().body(new ErroResponseDTO(e.getMessage(), HttpStatus.BAD_REQUEST.toString()));
+    }
+    
+    @ExceptionHandler(VotoExistenteException.class)
+    private ResponseEntity<ErroResponseDTO> votoExistente(VotoExistenteException e) {
         return ResponseEntity.badRequest().body(new ErroResponseDTO(e.getMessage(), HttpStatus.BAD_REQUEST.toString()));
     }
 

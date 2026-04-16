@@ -15,5 +15,5 @@ CREATE TABLE IF NOT EXISTS voto (
     id_restaurante varchar(36) not null,
 
     foreign key (id_funcionario) references funcionario(id_funcionario),
-    foreign key (id_restaurante) references funcionario(id_funcionario)
+    foreign key (id_restaurante) references restaurante(id_restaurante)
 );
